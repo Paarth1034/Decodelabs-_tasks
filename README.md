@@ -95,9 +95,9 @@ This repository contains the complete quantitative finance portfolio developed d
 ```text
 .
 ├── project_1_technical_analysis/
-│   └── app.py              # Project 1: Price Action & Circuit Breakers Engine
+│   └── Project1.py              # Project 1: Price Action & Circuit Breakers Engine
 ├── project_2_fundamental_valuation/
-│   └── app.py              # Project 2: DCF Model & SEC Filings Valuation Desk
+│   └── Project2.py              # Project 2: DCF Model & SEC Filings Valuation Desk
 ├── project_3_quant_backtest/
-│   └── app.py              # Project 3: Algorithmic Backtester & WFO Engine
+│   └── Project3.py              # Project 3: Algorithmic Backtester & WFO Engine
 ├── README.md               # Repository Documentation
